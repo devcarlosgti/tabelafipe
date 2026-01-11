@@ -1,0 +1,5 @@
+br\com\alura\tabelafipe\service\IConverteDados.class
+br\com\alura\tabelafipe\TabelafipeApplication.class
+br\com\alura\tabelafipe\principal\Principal.class
+br\com\alura\tabelafipe\service\ConverteDados.class
+br\com\alura\tabelafipe\service\ConsumoApi.class
